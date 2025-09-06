@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Site</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      nav {
+        background-color: #007bff;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: rgb(255, 217, 0);
+        cursor: pointer;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        font-weight: 500;
+        font-size: 18px;
+        color: white;
+      }
+      nav ul li {
+        cursor: pointer;
+      }
+      nav ul li:hover {
+        color: #fcdc5e;
+      }
+      .main h1,
+      .main p {
+        text-align: center;
+        margin: 30px;
+      }
+      .button {
+        display: flex;
+        justify-content: center;
+        margin: 35px;
+      }
+      .button button {
+        padding: 12px 20px;
+        font-size: 16px;
+        border: none;
+        background-color: #007bff;
+        color: white;
+        cursor: pointer;
+        border-radius: 6px;
+      }
+      .button button:hover {
+        background-color: #0056b3;
+      }
+
+      /* ------------------
+         📱 Responsive Part
+         ------------------ */
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column; /* Stack logo + menu vertically */
+          padding: 20px;
+        }
+        nav ul {
+          flex-direction: column; /* Stack links vertically */
+          gap: 15px;
+          margin-top: 10px;
+        }
+        .main h1 {
+          font-size: 20px; /* Smaller heading on phone */
+        }
+        .main p {
+          font-size: 14px;
+          margin: 15px;
+        }
+        .button button {
+          width: 90%; /* Full-width button */
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">UltraEdit</div>
+        <ul>
+          <li>Products</li>
+          <li>Pricing</li>
+          <li>Services</li>
+          <li>Our Company</li>
+        </ul>
+      </nav>
+    </header>
+    <div class="main">
+      <h1>Download UltraEdit for Windows Reviews</h1>
+      <p>
+        Download and try UltraEdit before you buy it! This download includes the
+        full Windows version of the text editor.
+      </p>
+    </div>
+    <div class="button">
+      <button>Download Mac or Linux version</button>
+    </div>
+  </body>
+</html>
